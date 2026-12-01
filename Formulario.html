@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <form action="#" method="post">
+      <div>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+      </div>
+      <div>
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="Ingresa tu teléfono">
+      </div>
+      <div>
+        <fieldset>
+          <legend>Seleccione su posición</legend>
+          <div>
+            <input type="radio" name="posicion" id="Portero" value="Portero" required>
+            <label for="Portero">Portero</label>
+          </div>
+          <div>
+            <input type="radio" name="posicion" id="Defensa" value="Defensa">
+            <label for="Defensa">Defensa</label>
+          </div>
+          <div>
+            <input type="radio" name="posicion" id="Delantero" value="Delantero">
+            <label for="Delantero">Delantero</label>
+          </div>
+          <div>
+            <input type="radio" name="posicion" id="Mediocampista" value="Mediocampista">
+            <label for="Mediocampista">Mediocampista</label>
+          </div>
+        </fieldset>
+      </div>
+      <div>
+        <label for="categoria">Categoría:</label>
+        <select name="categoria" id="categoria">
+          <option value="Infantil">Infantil</option>
+          <option value="Juvenil">Juvenil</option>
+          <option value="Cadete">Cadete</option>
+        </select>
+      </div>
+      <div>
+        <input type="radio" id="Zurdo" name="pierna_habil" value="Zurdo" required>
+        <label for="Zurdo">Pierna Habil: Zurdo</label>
+      </div>
+      <div>
+        <input type="radio" id="Diestro" name="pierna_habil" value="Diestro">
+        <label for="Diestro">Pierna Habil: Diestro</label>
+      </div>
+      <div>
+        <input type="radio" id="Ambidiestro" name="pierna_habil" value="Ambidiestro">
+        <label for="Ambidiestro">Pierna Habil: Ambidiestro</label>
+      </div>
+      <div>
+        <label for="observaciones" style="display: block;">Escribe tu posición en el campo:</label>
+        <textarea id="observaciones" name="observaciones" rows="4" cols="50" placeholder="Ingresa tu posición en el campo"></textarea>
+      </div>
+    
+      <style>
+        table {
+          border-collapse: collapse;
+          width: 100%;
+        }
+        th, td {
+          border: 1px solid #ddd;
+          padding: 8px;
+          text-align: left;
+        }
+        th {
+          background-color: #f2f2f2;
+        }
+      </style>
+        <table>
+          <caption>Horarios de entrenamiento</caption>
+          <thead>
+            <tr>
+              <th scope="col">Día</th>
+              <th scope="col">Grupo</th>
+              <th scope="col">Horario</th>
+              <th scope="col">Entrenador</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Lunes</th>
+              <td>Infantil</td>
+              <td>15:00 a 17:00</td>
+              <td>Carlos Díaz</td>
+            </tr>
+            <tr>
+              <th scope="row">Martes</th>
+              <td>Juvenil</td>
+              <td>13:00 a 15:00</td>
+              <td>Marío López</td>
+            </tr>
+            <tr>
+              <th scope="row">Miércoles</th>
+              <td>Juvenil</td>
+              <td>13:00 a 15:00</td>
+              <td>Marío López</td>
+            </tr>
+            <tr>
+              <th scope="row">Jueves</th>
+              <td>Cadete</td>
+              <td>17:00 a 19:00</td>
+                <td>Pedro Gómez</td>
+            </tr>
+            <tr>
+              <th scope="row">Viernes</th>
+              <td>Infantil</td>
+              <td>15:00 a 17:00</td>
+              <td>Carlos Díaz</td>
+            </tr>
+            <tr>
+              <th scope="row">Sábado</th>
+              <td>Cadete</td>
+              <td>17:00 a 19:00</td>
+              <td>Pedro Gómez</td>
+    
+          </tbody>
+        </table>
+      
+      <button type="submit">Enviar</button>
+      <button type="reset">Limpiar</button>
+    </form>
+    
+</body>

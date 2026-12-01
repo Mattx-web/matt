@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flash Studio | Reservas</title>
+</head>
+<body>
+    <header>
+        <img src="imagenes/logo.jpg" alt="Logo de Flash Studio" width="180">
+        <h1>Reserva tu sesión fotográfica</h1>
+        <nav>
+            <a href="index.html">Inicio</a> |
+            <a href="galeria.html">Galería</a> |
+            <a href="reservas.html">Reservas</a>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <p>Completa tus datos para solicitar una sesión en Flash Studio. Los campos con * son obligatorios.</p>
+        <form action="reservas.html" method="get">
+            <fieldset>
+                <legend>Datos personales</legend>
+                <p>
+                    <label for="nombre">Nombre completo *</label><br>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo" required>
+                </p>
+                <p>
+                    <label for="correo">Correo electrónico *</label><br>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                </p>
+                <p>
+                    <label for="telefono">Teléfono *</label><br>
+                    <input type="tel" id="telefono" name="telefono" placeholder="0991234567" required>
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Detalles de la sesión</legend>
+                <p>
+                    <label for="tipo">Tipo de fotografía *</label><br>
+                    <select id="tipo" name="tipo" required>
+                        <option value="" selected disabled>Selecciona una opción</option>
+                        <option value="boda">Fotografía de bodas</option>
+                        <option value="retrato">Retratos profesionales</option>
+                        <option value="naturaleza">Fotografía de naturaleza</option>
+                        <option value="graduacion">Sesiones de graduación</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="fecha">Fecha de sesión *</label><br>
+                    <input type="date" id="fecha" name="fecha" required>
+                </p>
+                <fieldset>
+                    <legend>Horario preferido *</legend>
+                    <input type="radio" id="horario1" name="horario" value="08-10" required>
+                    <label for="horario1">08:00 - 10:00</label><br>
+                    <input type="radio" id="horario2" name="horario" value="10-12" required>
+                    <label for="horario2">10:00 - 12:00</label><br>
+                    <input type="radio" id="horario3" name="horario" value="14-16" required>
+                    <label for="horario3">14:00 - 16:00</label><br>
+                    <input type="radio" id="horario4" name="horario" value="16-18" required>
+                    <label for="horario4">16:00 - 18:00</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Servicios adicionales</legend>
+                    <input type="checkbox" id="edicion" name="servicios" value="edicion">
+                    <label for="edicion">Edición de fotografías</label><br>
+                    <input type="checkbox" id="album" name="servicios" value="album">
+                    <label for="album">Álbum fotográfico</label><br>
+                    <input type="checkbox" id="impresion" name="servicios" value="impresion">
+                    <label for="impresion">Impresión de fotografías</label><br>
+                    <input type="checkbox" id="video" name="servicios" value="video">
+                    <label for="video">Grabación de video</label>
+                </fieldset>
+                <p>
+                    <label for="comentarios">Comentarios adicionales</label><br>
+                    <textarea id="comentarios" name="comentarios" rows="5" cols="40" placeholder="Escribe tus comentarios aquí"></textarea>
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Términos y condiciones *</legend>
+                <p>La solicitud es una demostración académica y no confirma una reserva real.</p>
+                <input type="radio" id="acepto" name="terminos" value="si" required>
+                <label for="acepto">Acepto los términos y condiciones</label><br>
+                <input type="radio" id="noacepto" name="terminos" value="no" required>
+                <label for="noacepto">No acepto los términos y condiciones</label>
+            </fieldset>
+            <p>
+                <button type="submit">Enviar solicitud</button>
+                <button type="reset">Limpiar</button>
+            </p>
+        </form>
+        <p>Formulario de demostración: utiliza datos ficticios. No se guardan reservas en una base de datos.</p>
+    </main>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Flash Studio. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
