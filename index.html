@@ -1,13 +1,230 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Mi página web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kratos | God of War</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #101012;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: black;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 3px solid darkred;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        .portada {
+            background: radial-gradient(#632323, #101012);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .portada h1 {
+            font-family: Georgia, serif;
+            font-size: 90px;
+            letter-spacing: 10px;
+            margin: 0;
+        }
+
+        .simbolo {
+            color: darkred;
+            font-size: 100px;
+        }
+
+        .boton {
+            display: inline-block;
+            background-color: darkred;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 25px;
+        }
+
+        h2 {
+            color: #d8b17a;
+            border-bottom: 2px solid darkred;
+            padding-bottom: 10px;
+        }
+
+        .sagas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background-color: #222222;
+            padding: 25px;
+            border-radius: 10px;
+            border-top: 4px solid darkred;
+            flex: 1;
+            min-width: 230px;
+        }
+
+        .tarjeta:hover {
+            background-color: #302020;
+        }
+
+        footer {
+            background-color: black;
+            text-align: center;
+            padding: 25px;
+            border-top: 3px solid darkred;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>HOLA MUNDO</h1>
-    <p>Bienvenidos a mi página web.</p>
+    <header>
+        <h2>GOD OF WAR</h2>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#historia">Historia</a>
+            <a href="#sagas">Sagas</a>
+            <a href="#personaje">Personaje</a>
+        </nav>
+    </header>
+
+    <div class="portada" id="inicio">
+
+        <div class="simbolo">Ω</div>
+
+        <h1>KRATOS</h1>
+
+        <h3>EL FANTASMA DE ESPARTA</h3>
+
+        <p>De guerrero espartano a dios de la guerra.</p>
+
+        <a class="boton" href="#historia">
+            Descubre su historia
+        </a>
+
+    </div>
+
+    <section id="historia">
+
+        <h2>Historia de Kratos</h2>
+
+        <p>
+            Kratos es el protagonista de la saga de videojuegos
+            God of War. Nació en Esparta y se convirtió en uno
+            de los guerreros más poderosos de Grecia.
+        </p>
+
+        <p>
+            Su relación con los dioses del Olimpo cambió su
+            destino para siempre. Después de abandonar Grecia,
+            comenzó una nueva vida en las tierras nórdicas
+            junto a su hijo Atreus.
+        </p>
+
+    </section>
+
+    <section id="sagas">
+
+        <h2>Sagas de God of War</h2>
+
+        <div class="sagas">
+
+            <div class="tarjeta">
+
+                <h2>Saga Griega</h2>
+
+                <p>
+                    Kratos se enfrenta a los dioses del Olimpo
+                    en una historia marcada por la ambición,
+                    la venganza y el destino.
+                </p>
+
+                <ul>
+                    <li>God of War (2005)</li>
+                    <li>God of War II (2007)</li>
+                    <li>God of War III (2010)</li>
+                    <li>God of War: Ascension (2013)</li>
+                </ul>
+
+            </div>
+
+            <div class="tarjeta">
+
+                <h2>Saga Nórdica</h2>
+
+                <p>
+                    Kratos comienza una nueva aventura junto
+                    a su hijo Atreus, explorando los nueve
+                    reinos y enfrentando su pasado.
+                </p>
+
+                <ul>
+                    <li>God of War (2018)</li>
+                    <li>God of War Ragnarok (2022)</li>
+                    <li>God of War: Valhalla (2023)</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="personaje">
+
+        <h2>Información del personaje</h2>
+
+        <ul>
+            <li><b>Nombre:</b> Kratos</li>
+            <li><b>Origen:</b> Esparta, Grecia</li>
+            <li><b>Padre:</b> Zeus</li>
+            <li><b>Hermano:</b> Deimos</li>
+            <li><b>Hijo:</b> Atreus</li>
+            <li><b>Apodo:</b> Fantasma de Esparta</li>
+            <li><b>Primera aparición:</b> 2005</li>
+        </ul>
+
+    </section>
+
+    <footer>
+
+        <h3>Ω GOD OF WAR Ω</h3>
+
+        <p>Página web de fans de God of War.</p>
+
+        <p>Desarrollado por Mattx-web | 2026</p>
+
+        <a class="boton" href="#inicio">Volver al inicio</a>
+
+    </footer>
 
 </body>
 </html>
